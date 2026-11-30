@@ -32,17 +32,17 @@ var imtahanNeticesi = 100;
 //   console.log('Netice:', imtahanNeticesi, '- Qiymet: F');
 // }
 
-// if (imtahanNeticesi >= 90 && imtahanNeticesi <= 100) {
-//   console.log('A');
-// } else if (imtahanNeticesi >= 80 && imtahanNeticesi <= 89) {
-//   console.log('B');
-// } else if (imtahanNeticesi >= 70 && imtahanNeticesi <= 79) {
-//   console.log('C');
-// } else if (imtahanNeticesi >= 0 && imtahanNeticesi <= 69) {
-//   console.log('F');
-// } else {
-//   console.log('Duzgun reqem daxil edin'); // EDGE CASE
-// }
+if (imtahanNeticesi >= 90 && imtahanNeticesi <= 100) {
+  console.log('A');
+} else if (imtahanNeticesi >= 80 && imtahanNeticesi <= 89) {
+  console.log('B');
+} else if (imtahanNeticesi >= 70 && imtahanNeticesi <= 79) {
+  console.log('C');
+} else if (imtahanNeticesi >= 0 && imtahanNeticesi <= 69) {
+  console.log('F');
+} else {
+  console.log('Duzgun reqem daxil edin'); // EDGE CASE
+}
 
 // if (imtahanNeticesi == 100) {
 //   console.log('URAA teqaude qazandin!');
@@ -60,7 +60,9 @@ var isStartResult = confirm('Imtahan neticevizi yazmaq isteyirsiniz?');
 if (isStartResult) {
   // imtahan neticesi logic...
 
-  var imtahanNeticesi = prompt('Imtahan neticevizi yazin');
+  var imtahanNeticesiStr = prompt('Imtahan neticevizi yazin'); //"92" "dasdsadsh"
+
+  var imtahanNeticesi = parseInt(imtahanNeticesiStr); // 92 - NAN
 
   if (imtahanNeticesi >= 90 && imtahanNeticesi <= 100) {
     alert('A');
