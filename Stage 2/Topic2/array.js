@@ -76,7 +76,7 @@ var listCount = nestedList.length;
 
 // var list = [a, a2, a3]; // [12, 10, 8]
 
-var numbers = [[1, 2], 3, 4, 5, [7, 8, 9, [100, 1002]]];
+// var numbers = [[1, 2], 3, 4, 5, [7, 8, 9, [100, 1002]]];
 
 // var result = numbers.flat(2);
 
