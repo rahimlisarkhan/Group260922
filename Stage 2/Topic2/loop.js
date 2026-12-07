@@ -95,12 +95,38 @@
 var numbers = [2, 4, 5, 7, 12, 11, 15, 34, 21, 55, 43];
 var list = [];
 
-for (var i = 0; i < numbers.length; i++) {
+var i = 0;
+
+while (i < numbers.length) {
+  // while (list.length < numbers.length) {
   var num = numbers[i];
 
   var result = num * 10;
 
   list.push(result);
+  i++;
 }
+
+// for (var i = 0; i < numbers.length; i++) {
+//   var num = numbers[i];
+
+//   var result = num * 10;
+
+//   list.push(result);
+// }
+
+// for (var num of numbers) {
+//   var result = num * 10;
+
+//   list.push(result);
+// }
+
+// for (var i in numbers) {
+//   var num = numbers[i];
+
+//   var result = num * 10;
+
+//   list.push(result);
+// }
 
 console.log(list);
