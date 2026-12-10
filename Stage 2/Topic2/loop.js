@@ -92,20 +92,20 @@
 
 // var result = `Hormetli ${fullname}! Sizi ...`;
 
-var numbers = [2, 4, 5, 7, 12, 11, 15, 34, 21, 55, 43];
-var list = [];
+// var numbers = [2, 4, 5, 7, 12, 11, 15, 34, 21, 55, 43];
+// var list = [];
 
-var i = 0;
+// var i = 0;
 
-while (i < numbers.length) {
-  // while (list.length < numbers.length) {
-  var num = numbers[i];
+// while (i < numbers.length) {
+//   // while (list.length < numbers.length) {
+//   var num = numbers[i];
 
-  var result = num * 10;
+//   var result = num * 10;
 
-  list.push(result);
-  i++;
-}
+//   list.push(result);
+//   i++;
+// }
 
 // for (var i = 0; i < numbers.length; i++) {
 //   var num = numbers[i];
